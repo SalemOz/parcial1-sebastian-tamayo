@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Servicios Digitales</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="Css/styles.css">
+</head>
+
+<body>
+
+    <div class="container mt-4">
+
+        <h1>Catalogo de Servicios Digitales</h1>
+
+        <button id="modoBtn" class="btn btn-dark">Modo oscuro</button>
+
+        <section class="lista-servicios row g-3 mt-3">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="Img/desarrolo_web.png" class="card-img-top" alt="Desarrollo web">
+                    <div class="card-body">
+                        <h5 class="card-title">Desarrollo Web</h5>
+                        <p class="card-text">Creacion de sitios web modernos y responsivos.</p>
+                        <button class="btn btn-primary" onclick="solicitarServicio()">Solicitar servicio</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="Img/hosting.png" class="card-img-top" alt="Hosting">
+                    <div class="card-body">
+                        <h5 class="card-title">Hosting</h5>
+                        <p class="card-text">Alojamiento confiable para tus proyectos digitales.</p>
+                        <button class="btn btn-primary" onclick="solicitarServicio()">Solicitar servicio</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="Img/diseño.png" class="card-img-top" alt="Diseno UX/UI">
+                    <div class="card-body">
+                        <h5 class="card-title">Diseno UX/UI</h5>
+                        <p class="card-text">Experiencias intuitivas y atractivas para tus usuarios.</p>
+                        <button class="btn btn-primary" onclick="solicitarServicio()">Solicitar servicio</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="Img/marketing.png" class="card-img-top" alt="Marketing digital">
+                    <div class="card-body">
+                        <h5 class="card-title">Marketing Digital</h5>
+                        <p class="card-text">Campanas efectivas para posicionar tu marca.</p>
+                        <button class="btn btn-primary" onclick="solicitarServicio()">Solicitar servicio</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="Img/seo.png" class="card-img-top" alt="SEO">
+                    <div class="card-body">
+                        <h5 class="card-title">SEO</h5>
+                        <p class="card-text">Optimizacion para mejorar tu visibilidad en buscadores.</p>
+                        <button class="btn btn-primary" onclick="solicitarServicio()">Solicitar servicio</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="Img/movil.png" class="card-img-top" alt="Desarrollo movil">
+                    <div class="card-body">
+                        <h5 class="card-title">Desarrollo Movil</h5>
+                        <p class="card-text">Apps rapidas y seguras para Android y iOS.</p>
+                        <button class="btn btn-primary" onclick="solicitarServicio()">Solicitar servicio</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="Img/soporte.png" class="card-img-top" alt="Soporte tecnico">
+                    <div class="card-body">
+                        <h5 class="card-title">Soporte Tecnico</h5>
+                        <p class="card-text">Atencion rapida para mantener tus sistemas activos.</p>
+                        <button class="btn btn-primary" onclick="solicitarServicio()">Solicitar servicio</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="Img/consultoria.png" class="card-img-top" alt="Consultoria tecnologica">
+                    <div class="card-body">
+                        <h5 class="card-title">Consultoria Tecnologica</h5>
+                        <p class="card-text">Estrategias y soluciones para tu transformacion digital.</p>
+                        <button class="btn btn-primary" onclick="solicitarServicio()">Solicitar servicio</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <h3 class="mt-5">Registro de Cliente</h3>
+
+        <form id="formulario" novalidate>
+
+            <div class="mb-2">
+                <input type="text" id="nombre" placeholder="Nombre" class="form-control">
+                <div class="invalid-feedback">Ingrese un nombre valido.</div>
+            </div>
+            <div class="mb-2">
+                <input type="text" id="apellido" placeholder="Apellidos" class="form-control">
+                <div class="invalid-feedback">Ingrese apellidos validos.</div>
+            </div>
+            <div class="mb-2">
+                <input type="text" id="edad" placeholder="Edad" class="form-control">
+                <div class="invalid-feedback">Ingrese una edad valida (1-120).</div>
+            </div>
+            <div class="mb-2">
+                <input type="text" id="ciudad" placeholder="Ciudad" class="form-control">
+                <div class="invalid-feedback">Ingrese una ciudad valida.</div>
+            </div>
+            <div class="mb-2">
+                <input type="text" id="telefono" placeholder="Telefono" class="form-control">
+                <div class="invalid-feedback">Ingrese un telefono valido (7-10 digitos).</div>
+            </div>
+            <div class="mb-2">
+                <input type="text" id="correo" placeholder="Correo electronico" class="form-control">
+                <div class="invalid-feedback">Ingrese un correo valido.</div>
+            </div>
+            <div class="mb-3">
+                <select id="servicio" class="form-select">
+                    <option value="">Tipo de servicio de interes</option>
+                    <option>Desarrollo Web</option>
+                    <option>Marketing Digital</option>
+                    <option>Hosting</option>
+                </select>
+                <div class="invalid-feedback">Seleccione un tipo de servicio.</div>
+            </div>
+            <button class="btn btn-success" type="submit">
+                Registrar
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="modal fade" id="registroModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Datos del registro</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-group">
+                        <li class="list-group-item"><strong>Nombre:</strong> <span id="mNombre"></span></li>
+                        <li class="list-group-item"><strong>Apellidos:</strong> <span id="mApellido"></span>
+                        </li>
+                        <li class="list-group-item"><strong>Edad:</strong> <span id="mEdad"></span></li>
+                        <li class="list-group-item"><strong>Ciudad:</strong> <span id="mCiudad"></span></li>
+                        <li class="list-group-item"><strong>Telefono:</strong> <span id="mTelefono"></span></li>
+                        <li class="list-group-item"><strong>Correo:</strong> <span id="mCorreo"></span></li>
+                        <li class="list-group-item"><strong>Servicio:</strong> <span id="mServicio"></span></li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="serviciosModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Servicios seleccionados</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="mb-0">Servicios seleccionados: <strong id="mServiciosCount">0</strong></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="Js/script.js"></script>
+
+</body>
+
+</html>
